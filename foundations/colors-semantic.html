@@ -1,0 +1,26 @@
+<!-- @dsCard group="Colors" viewport="700x150" name="Functional / semantic" subtitle="WhatsApp · Pix · Sale · Success · Star — used sparingly beside gold" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; padding: 22px; background: var(--surface-page); }
+  .row { display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; }
+  .sw { height: 56px; border-radius: var(--radius-sm); display:flex; align-items:center; justify-content:center; font-family: var(--font-sans); font-size: 11px; font-weight:700; }
+  .name { font-family: var(--font-sans); font-size: 10px; color: var(--text-1); font-weight:600; margin-top: 7px; }
+  .use { font-family: var(--font-sans); font-size: 9px; color: var(--text-3); }
+  .cell { display:flex; flex-direction: column; }
+</style>
+</head>
+<body>
+  <div class="row">
+    <div class="cell"><div class="sw" style="background:var(--whatsapp);color:#04340f">WhatsApp</div><div class="name">--whatsapp</div><div class="use">Contato</div></div>
+    <div class="cell"><div class="sw" style="background:var(--pix);color:#05312b">Pix</div><div class="name">--pix</div><div class="use">Pagamento</div></div>
+    <div class="cell"><div class="sw" style="background:var(--sale);color:#3a0f08">−40%</div><div class="name">--sale</div><div class="use">Desconto / urgência</div></div>
+    <div class="cell"><div class="sw" style="background:var(--success);color:#06301d">✓ Em estoque</div><div class="name">--success</div><div class="use">Confirmação</div></div>
+    <div class="cell"><div class="sw" style="background:var(--star);color:#3a2a05">★★★★★</div><div class="name">--star</div><div class="use">Avaliações</div></div>
+    <div class="cell"><div class="sw" style="background:var(--info);color:#0a2438">Info</div><div class="name">--info</div><div class="use">Aviso neutro</div></div>
+  </div>
+</body>
+</html>

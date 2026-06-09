@@ -1,0 +1,29 @@
+<!-- @dsCard group="Brand" viewport="700x200" name="Logo & mark" subtitle="The ✦ sparkle-in-circle mark with gold glow" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; padding: 0; background: var(--surface-page); display:flex; align-items:center; gap: 56px; justify-content:center; height: 200px; }
+  .lockup { display: flex; align-items: center; gap: 16px; }
+  .mark { width: 60px; height: 60px; filter: drop-shadow(var(--glow-gold)); }
+  .word { display:flex; flex-direction: column; line-height: 1; }
+  .word b { font-family: var(--font-display); font-weight: 600; font-size: 32px; color: var(--gold-400); letter-spacing: .01em; }
+  .word small { font-family: var(--font-sans); font-size: 10px; letter-spacing: .34em; text-transform: uppercase; color: var(--text-3); margin-top: 6px; }
+  .onlight { background: var(--cream-100); padding: 20px 26px; border-radius: var(--radius-md); }
+  .onlight b { color: var(--gold-700); }
+  .onlight small { color: var(--ink-500); }
+</style>
+</head>
+<body>
+  <div class="lockup">
+    <img class="mark" src="../assets/lm-mark.svg" alt="LM mark">
+    <div class="word"><b>LM Importados</b><small>Perfumes Árabes</small></div>
+  </div>
+  <div class="lockup onlight">
+    <img class="mark" src="../assets/lm-mark.svg" alt="LM mark" style="filter:none">
+    <div class="word"><b>LM Importados</b><small>Perfumes Árabes</small></div>
+  </div>
+</body>
+</html>

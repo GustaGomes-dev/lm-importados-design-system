@@ -1,0 +1,29 @@
+<!-- @dsCard group="Colors" viewport="700x150" name="Ink — warm near-blacks" subtitle="The house background ramp, tinted toward oud/brown" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; padding: 22px; background: var(--surface-page); }
+  .row { display: grid; grid-template-columns: repeat(8, 1fr); gap: 10px; }
+  .sw { border-radius: var(--radius-sm); border: 1px solid var(--border-subtle); aspect-ratio: 1.1; display: flex; align-items: flex-end; padding: 8px; }
+  .lbl { font-family: var(--font-sans); font-size: 10px; color: var(--text-3); letter-spacing: 0.02em; }
+  .name { font-family: var(--font-sans); font-size: 11px; color: var(--text-1); font-weight: 600; }
+  .hex { font-family: var(--font-sans); font-size: 9.5px; color: var(--text-3); }
+  .cell { display: flex; flex-direction: column; gap: 4px; }
+</style>
+</head>
+<body>
+  <div class="row" id="row"></div>
+  <script>
+    const inks = [
+      ['--ink-950','#080605'],['--ink-900','#0d0b09'],['--ink-850','#131010'],['--ink-800','#1a1614'],
+      ['--ink-700','#261f1b'],['--ink-600','#322a24'],['--ink-500','#463c33'],['--ink-400','#6b5e50']
+    ];
+    document.getElementById('row').innerHTML = inks.map(([v,h]) =>
+      `<div class="cell"><div class="sw" style="background:${h}"></div><div class="name">${v.replace('--','')}</div><div class="hex">${h}</div></div>`
+    ).join('');
+  </script>
+</body>
+</html>

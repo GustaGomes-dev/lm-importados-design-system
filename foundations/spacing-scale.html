@@ -1,0 +1,25 @@
+<!-- @dsCard group="Spacing" viewport="700x150" name="Spacing scale — 8px base" subtitle="The rhythm behind padding, gaps and stacks" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; padding: 24px 28px; background: var(--surface-page); }
+  .row { display: flex; align-items: flex-end; gap: 16px; }
+  .cell { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+  .bar { width: 100%; background: linear-gradient(180deg, var(--gold-400), var(--gold-600)); border-radius: 3px; }
+  .tk { font-family: var(--font-sans); font-size: 10px; color: var(--text-3); }
+  .px { font-family: var(--font-sans); font-size: 11px; color: var(--text-1); font-weight: 600; }
+</style>
+</head>
+<body>
+  <div class="row" id="row"></div>
+  <script>
+    const s = [['1',4],['2',8],['3',12],['4',16],['5',24],['6',32],['7',48],['8',64]];
+    document.getElementById('row').innerHTML = s.map(([n,px]) =>
+      `<div class="cell" style="width:${px+8}px"><div class="bar" style="height:${px}px"></div><div class="px">${px}</div><div class="tk">space-${n}</div></div>`
+    ).join('');
+  </script>
+</body>
+</html>

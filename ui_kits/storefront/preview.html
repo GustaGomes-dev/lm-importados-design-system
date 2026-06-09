@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LM Importados — Preview Desktop & Mobile</title>
+<link rel="stylesheet" href="../../styles.css">
+<style>
+  html, body { height: 100%; margin: 0; background:
+    radial-gradient(70% 60% at 50% 0%, color-mix(in srgb, var(--gold-400) 9%, transparent), transparent 60%),
+    var(--ink-950); }
+  .wrap { min-height: 100%; display: flex; flex-direction: column; align-items: center; padding: 32px 20px 60px; box-sizing: border-box; }
+  .head { display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center; margin-bottom: 34px; }
+  .head .mark { width: 50px; height: 50px; filter: drop-shadow(var(--glow-gold)); }
+  .head h1 { font-family: var(--font-display); font-weight: 600; font-size: 2.4rem; color: var(--text-1); margin: 0; }
+  .head p { font-family: var(--font-sans); font-size: 0.95rem; color: var(--text-3); margin: 0; max-width: 560px; line-height: 1.55; }
+  .open-btn { display: inline-flex; align-items: center; gap: 8px; font-family: var(--font-sans); font-weight: 600; font-size: 0.9rem; letter-spacing: .04em; color: var(--text-on-gold); background: linear-gradient(180deg, var(--gold-300), var(--gold-500)); border: 1.5px solid var(--gold-400); border-radius: 999px; padding: 12px 24px; text-decoration: none; box-shadow: var(--shadow-gold); margin-top: 6px; }
+
+  .stage { display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start; justify-content: center; width: 100%; }
+
+  .col { display: flex; flex-direction: column; align-items: center; gap: 16px; }
+  .col .label { font-family: var(--font-sans); font-size: 0.75rem; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--text-gold); display: inline-flex; align-items: center; gap: 10px; }
+  .col .label::before { content: ''; width: 26px; height: 1px; background: linear-gradient(90deg, var(--gold-500), transparent); }
+
+  /* Desktop browser frame */
+  .browser { width: min(960px, 92vw); border-radius: 14px; overflow: hidden; border: 1px solid var(--border-strong); box-shadow: var(--shadow-lg); background: var(--ink-800); }
+  .browser .bar { height: 42px; display: flex; align-items: center; gap: 16px; padding: 0 16px; background: var(--ink-750); border-bottom: 1px solid var(--border-subtle); }
+  .dots { display: flex; gap: 7px; }
+  .dots span { width: 11px; height: 11px; border-radius: 50%; }
+  .url { flex: 1; height: 26px; border-radius: 7px; background: var(--ink-900); border: 1px solid var(--border-subtle); display: flex; align-items: center; gap: 8px; padding: 0 12px; font-family: var(--font-sans); font-size: 0.72rem; color: var(--text-3); }
+  .browser .view { height: 620px; background: var(--ink-900); }
+  .browser iframe { width: 1280px; height: 1490px; border: 0; transform: scale(0.482); transform-origin: top left; }
+
+  /* Phone frame */
+  .phone { width: 392px; height: 812px; border-radius: 52px; padding: 13px; background: linear-gradient(160deg, #2a2421, #14110f); box-shadow: var(--shadow-lg), inset 0 0 0 2px color-mix(in srgb, var(--gold-400) 22%, transparent); position: relative; }
+  .phone .screen { width: 100%; height: 100%; border-radius: 40px; overflow: hidden; background: var(--ink-900); position: relative; }
+  .phone .notch { position: absolute; top: 13px; left: 50%; transform: translateX(-50%); width: 130px; height: 26px; background: #14110f; border-radius: 0 0 16px 16px; z-index: 5; }
+  .phone iframe { width: 414px; height: 898px; border: 0; transform: scale(0.884); transform-origin: top left; }
+
+  @media (max-width: 520px) {
+    .phone { width: 340px; height: 705px; }
+    .phone iframe { transform: scale(0.764); }
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="head">
+      <img class="mark" src="../../assets/lm-mark.svg" alt="LM">
+      <h1>LM Importados — Loja</h1>
+      <p>Pré-visualização ao vivo da loja nas versões <b style="color:var(--gold-300)">desktop</b> e <b style="color:var(--gold-300)">mobile</b>. As duas são totalmente clicáveis: navegue, filtre, abra um produto e finalize no Pix. Para a experiência em tela cheia, abra a loja diretamente.</p>
+      <a class="open-btn" href="index.html" target="_blank" rel="noopener">Abrir loja em tela cheia &nbsp;→</a>
+    </div>
+
+    <div class="stage">
+      <div class="col">
+        <span class="label">Versão Desktop</span>
+        <div class="browser">
+          <div class="bar">
+            <div class="dots"><span style="background:#ff5f57"></span><span style="background:#febc2e"></span><span style="background:#28c840"></span></div>
+            <div class="url">🔒 lmimportados.net</div>
+          </div>
+          <div class="view"><iframe src="index.html" title="LM Importados desktop" scrolling="no"></iframe></div>
+        </div>
+      </div>
+
+      <div class="col">
+        <span class="label">Versão Mobile</span>
+        <div class="phone">
+          <div class="notch"></div>
+          <div class="screen"><iframe src="index.html" title="LM Importados mobile"></iframe></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

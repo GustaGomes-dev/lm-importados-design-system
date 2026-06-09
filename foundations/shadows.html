@@ -1,0 +1,26 @@
+<!-- @dsCard group="Spacing" viewport="700x180" name="Shadows & gold glow" subtitle="Warm soft elevation + the signature gold halo" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; padding: 30px 28px; background: var(--surface-page); }
+  .row { display: flex; gap: 26px; align-items: center; flex-wrap: wrap; }
+  .cell { display: flex; flex-direction: column; align-items: center; gap: 12px; }
+  .box { width: 96px; height: 64px; background: var(--surface-raised); border-radius: var(--radius-md); border: 1px solid var(--border-subtle); }
+  .glow { border-color: var(--border-gold); box-shadow: var(--shadow-gold); }
+  .halo { background: radial-gradient(circle at center, var(--gold-500), var(--ink-700)); box-shadow: var(--glow-gold); border: 0; }
+  .tk { font-family: var(--font-sans); font-size: 10px; color: var(--text-3); }
+</style>
+</head>
+<body>
+  <div class="row">
+    <div class="cell"><div class="box" style="box-shadow:var(--shadow-sm)"></div><div class="tk">shadow-sm</div></div>
+    <div class="cell"><div class="box" style="box-shadow:var(--shadow-md)"></div><div class="tk">shadow-md</div></div>
+    <div class="cell"><div class="box" style="box-shadow:var(--shadow-lg)"></div><div class="tk">shadow-lg</div></div>
+    <div class="cell"><div class="box glow"></div><div class="tk">shadow-gold</div></div>
+    <div class="cell"><div class="box halo"></div><div class="tk">glow-gold (aura)</div></div>
+  </div>
+</body>
+</html>

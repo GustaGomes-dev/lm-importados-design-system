@@ -1,0 +1,52 @@
+<!-- @dsCard group="Components" viewport="700x240" name="Price, Rating & Trust" subtitle="BRL price ladder, gold star reviews, reassurance units" -->
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="../../styles.css">
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<script src="../../_ds_bundle.js"></script>
+<style>
+  body { margin: 0; padding: 26px; background: var(--surface-page); }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 26px 34px; align-items: start; }
+  .lbl { font-family: var(--font-sans); font-size: 10px; letter-spacing: .16em; text-transform: uppercase; color: var(--text-3); margin-bottom: 12px; }
+  .stack { display: flex; flex-direction: column; gap: 14px; }
+  [data-lucide] { width: 20px; height: 20px; }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script type="text/babel">
+  const { PriceTag, Rating, TrustBadge } = window.LMImportadosDesignSystem_c97657;
+  const Ic = (n) => <i data-lucide={n}></i>;
+  function Demo() {
+    return (
+      <div className="grid">
+        <div><div className="lbl">Price ladder</div>
+          <PriceTag price={189.9} compareAt={279.9} pixPrice={171.0} installments={6} size="lg" />
+        </div>
+        <div><div className="lbl">Ratings</div>
+          <div className="stack">
+            <Rating value={4.8} count={213} showScore />
+            <Rating value={4} count={58} />
+            <Rating value={3.5} size={14} />
+          </div>
+        </div>
+        <div style={{gridColumn:'1 / -1'}}><div className="lbl">Trust badges</div>
+          <div style={{display:'grid',gridTemplateColumns:'repeat(3,1fr)',gap:'18px'}}>
+            <TrustBadge icon={Ic('shield-check')} title="100% Original" subtitle="Lacrado e autêntico" />
+            <TrustBadge icon={Ic('truck')} title="Frete Brasil" subtitle="Acima de R$199 grátis" />
+            <TrustBadge icon={Ic('badge-percent')} title="−5% no Pix" subtitle="Aprovação na hora" />
+          </div>
+        </div>
+      </div>
+    );
+  }
+  ReactDOM.createRoot(document.getElementById('root')).render(<Demo />);
+  setTimeout(() => window.lucide && window.lucide.createIcons(), 60);
+</script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!-- @dsCard group="Spacing" viewport="700x160" name="Corner radii" subtitle="Soft luxe rounding — pills for actions, 16–22px for cards" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; padding: 24px 28px; background: var(--surface-page); }
+  .row { display: flex; gap: 16px; align-items: flex-end; }
+  .cell { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+  .box { width: 72px; height: 60px; background: var(--surface-raised); border: 1px solid var(--border-gold); border-top: 2px solid var(--gold-400); }
+  .pill { width: 96px; height: 38px; border-radius: 999px; background: var(--gold-400); }
+  .tk { font-family: var(--font-sans); font-size: 10px; color: var(--text-3); }
+  .px { font-family: var(--font-sans); font-size: 11px; color: var(--text-1); font-weight: 600; }
+</style>
+</head>
+<body>
+  <div class="row" id="row">
+    <div class="cell"><div class="box" style="border-radius:6px"></div><div class="px">6</div><div class="tk">radius-xs</div></div>
+    <div class="cell"><div class="box" style="border-radius:10px"></div><div class="px">10</div><div class="tk">radius-sm</div></div>
+    <div class="cell"><div class="box" style="border-radius:16px"></div><div class="px">16</div><div class="tk">radius-md</div></div>
+    <div class="cell"><div class="box" style="border-radius:22px"></div><div class="px">22</div><div class="tk">radius-lg</div></div>
+    <div class="cell"><div class="box" style="border-radius:30px"></div><div class="px">30</div><div class="tk">radius-xl</div></div>
+    <div class="cell"><div class="pill"></div><div class="px">999</div><div class="tk">radius-pill</div></div>
+  </div>
+</body>
+</html>

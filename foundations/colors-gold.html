@@ -1,0 +1,30 @@
+<!-- @dsCard group="Colors" viewport="700x150" name="Gold — antique brand accent" subtitle="Gold is a spice, not a flood. --gold-400 (#d6b25e) is the core." -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; padding: 22px; background: var(--surface-page); }
+  .row { display: grid; grid-template-columns: repeat(8, 1fr); gap: 10px; }
+  .sw { border-radius: var(--radius-sm); aspect-ratio: 1.1; position: relative; }
+  .sw.core { box-shadow: var(--glow-gold); }
+  .name { font-family: var(--font-sans); font-size: 11px; color: var(--text-1); font-weight: 600; margin-top: 6px; }
+  .hex { font-family: var(--font-sans); font-size: 9.5px; color: var(--text-3); }
+  .tag { position: absolute; top: 6px; left: 6px; font-family: var(--font-sans); font-size: 8px; font-weight:700; letter-spacing:.1em; color: var(--text-on-gold); background: rgba(0,0,0,.18); padding: 2px 5px; border-radius: 4px; }
+  .cell { display: flex; flex-direction: column; }
+</style>
+</head>
+<body>
+  <div class="row" id="row"></div>
+  <script>
+    const golds = [
+      ['--gold-100','#f7eed6'],['--gold-200','#f1e4c2'],['--gold-300','#e6d09a'],['--gold-400','#d6b25e',1],
+      ['--gold-500','#c49a45'],['--gold-600','#a87d33'],['--gold-700','#846026'],['--gold-800','#5c4119']
+    ];
+    document.getElementById('row').innerHTML = golds.map(([v,h,core]) =>
+      `<div class="cell"><div class="sw ${core?'core':''}" style="background:${h}">${core?'<span class="tag">BRAND</span>':''}</div><div class="name">${v.replace('--','')}</div><div class="hex">${h}</div></div>`
+    ).join('');
+  </script>
+</body>
+</html>

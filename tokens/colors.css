@@ -1,0 +1,86 @@
+/* ===========================================================================
+   LM Importados — Color tokens
+   Mood: accessible luxury. Warm near-black "oud" ink + antique gold + champagne.
+   Base palette (raw) first, semantic aliases second. Reference semantics in UI.
+   =========================================================================== */
+
+:root {
+  /* --- Ink (warm near-blacks; the house background) --------------------- */
+  --ink-950: #080605;   /* deepest — footer, overlays            */
+  --ink-900: #0d0b09;   /* PAGE background                       */
+  --ink-850: #131010;   /* alt section band                      */
+  --ink-800: #1a1614;   /* surface                               */
+  --ink-750: #201b18;   /* surface, hovered                      */
+  --ink-700: #261f1b;   /* raised card                           */
+  --ink-600: #322a24;   /* hairline / divider on dark            */
+  --ink-500: #463c33;   /* stronger border                      */
+  --ink-400: #6b5e50;   /* disabled text on dark                 */
+
+  /* --- Gold (antique brand gold #d6b25e at the core) -------------------- */
+  --gold-100: #f7eed6;
+  --gold-200: #f1e4c2;
+  --gold-300: #e6d09a;
+  --gold-400: #d6b25e;  /* PRIMARY brand gold                    */
+  --gold-500: #c49a45;
+  --gold-600: #a87d33;
+  --gold-700: #846026;
+  --gold-800: #5c4119;
+
+  /* --- Champagne / cream (warm light text & paper surfaces) ------------- */
+  --cream-50:  #fbf6ec;
+  --cream-100: #f4ecdd;
+  --cream-200: #e7dcc8;
+  --cream-300: #cfc4b1;
+
+  /* --- Neutral text ramp on dark --------------------------------------- */
+  --text-strong: #f7f1e6;
+  --text-body:   #d6cdbe;
+  --text-muted:  #9d9384;
+  --text-faint:  #6f6658;
+
+  /* --- Functional / semantic raw --------------------------------------- */
+  --whatsapp:      #25d366;
+  --whatsapp-700:  #128c7e;
+  --pix:           #2bb9a8;   /* Pix teal — instant-payment accent     */
+  --pix-700:       #1d8576;
+  --sale:          #e0563f;   /* discount / urgency red-orange         */
+  --sale-700:      #b23a27;
+  --success:       #57b988;
+  --star:          #f2c14e;   /* review stars                          */
+  --info:          #6ea8d8;
+
+  /* =====================================================================
+     SEMANTIC ALIASES — prefer these in components & screens
+     ===================================================================== */
+
+  /* Surfaces */
+  --surface-page:    var(--ink-900);
+  --surface-band:    var(--ink-850);
+  --surface-card:    var(--ink-800);
+  --surface-raised:  var(--ink-700);
+  --surface-hover:   var(--ink-750);
+  --surface-inverse: var(--cream-100);
+
+  /* Text */
+  --text-1: var(--text-strong);   /* headings / key figures            */
+  --text-2: var(--text-body);     /* paragraph body                    */
+  --text-3: var(--text-muted);    /* captions, meta, secondary         */
+  --text-4: var(--text-faint);    /* disabled, faint labels            */
+  --text-on-gold: #2a1d08;        /* ink text sitting on a gold fill   */
+  --text-gold: var(--gold-400);   /* gold-tinted text & eyebrows       */
+
+  /* Borders & lines */
+  --border-subtle: var(--ink-600);
+  --border-strong: var(--ink-500);
+  --border-gold:   color-mix(in srgb, var(--gold-400) 45%, transparent);
+  --border-gold-strong: var(--gold-500);
+
+  /* Brand / accents */
+  --accent:        var(--gold-400);
+  --accent-hover:  var(--gold-300);
+  --accent-press:  var(--gold-500);
+  --accent-soft:   color-mix(in srgb, var(--gold-400) 9%, transparent);
+
+  /* Glow — the signature gold halo behind bottles & CTAs */
+  --glow-gold: 0 0 40px color-mix(in srgb, var(--gold-400) 28%, transparent);
+}

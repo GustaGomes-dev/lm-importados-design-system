@@ -1,0 +1,43 @@
+<!-- @dsCard group="Components" viewport="700x460" name="SectionHeader, Input & Accordion" subtitle="Section intro lockup, search/form fields, FAQ disclosure" -->
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="../../styles.css">
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<script src="../../_ds_bundle.js"></script>
+<style>
+  body { margin: 0; padding: 26px; background: var(--surface-page); }
+  .stack { display: flex; flex-direction: column; gap: 26px; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; align-items: start; }
+  [data-lucide] { width: 18px; height: 18px; }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script type="text/babel">
+  const { SectionHeader, Input, Accordion } = window.LMImportadosDesignSystem_c97657;
+  function Demo() {
+    return (
+      <div className="stack">
+        <SectionHeader eyebrow="Seleção especial" title="Perfumes em destaque" subtitle="A curadoria que mais conquista assinaturas." />
+        <div className="two">
+          <Input pill iconLeft={<i data-lucide="search"></i>} placeholder="Buscar perfume, marca ou inspiração..." />
+          <Input label="Seu melhor e-mail" placeholder="voce@email.com" type="email" hint="Cupom de 1ª compra no e-mail." />
+        </div>
+        <Accordion defaultOpen={0} items={[
+          { q: 'Os perfumes são originais?', a: 'Sim. Trabalhamos exclusivamente com perfumes árabes 100% originais e lacrados. As comparações com grifes são apenas referência olfativa.' },
+          { q: 'A fixação dura mesmo?', a: 'Nossas fragrâncias têm fixação Alta a Muito Alta — muitas superam 8h na pele e deixam rastro perceptível.' },
+          { q: 'Como escolho meu perfume?', a: 'Use os filtros por gênero, ocasião e perfil olfativo, ou chame no WhatsApp para uma indicação personalizada.' },
+        ]} />
+      </div>
+    );
+  }
+  ReactDOM.createRoot(document.getElementById('root')).render(<Demo />);
+  setTimeout(() => window.lucide && window.lucide.createIcons(), 60);
+</script>
+</body>
+</html>

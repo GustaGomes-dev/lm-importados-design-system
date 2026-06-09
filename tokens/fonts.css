@@ -1,0 +1,9 @@
+/* ===========================================================================
+   LM Importados — Webfonts
+   Display: Cormorant Garamond (high-contrast luxe serif, editorial headlines)
+   UI/Body: Jost (geometric humanist sans, modern fashion-retail body + UI)
+   Loaded from Google Fonts CDN. See README "Fonts" note — swap for self-hosted
+   binaries before production if offline rendering is required.
+   =========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Jost:wght@300;400;500;600;700&display=swap');

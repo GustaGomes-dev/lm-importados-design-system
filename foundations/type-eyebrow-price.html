@@ -1,0 +1,29 @@
+<!-- @dsCard group="Type" viewport="700x170" name="Eyebrow & price" subtitle="Tracked-uppercase label + the BRL price lockup" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; padding: 26px 28px; background: var(--surface-page); display:flex; gap: 48px; align-items: center; }
+  .blk { display: flex; flex-direction: column; gap: 12px; }
+  .price { display: flex; align-items: baseline; gap: 10px; font-family: var(--font-sans); }
+  .now { font-size: 2.25rem; font-weight: 600; color: var(--text-1); }
+  .cur { font-size: 1rem; color: var(--text-3); font-weight: 500; }
+  .was { font-size: 1rem; color: var(--text-4); text-decoration: line-through; }
+  .pix { font-family: var(--font-sans); font-size: .8125rem; color: var(--pix); font-weight: 600; }
+  .lbl { font-family: var(--font-sans); font-size: 10px; color: var(--text-3); }
+</style>
+</head>
+<body>
+  <div class="blk">
+    <span class="lm-eyebrow"><span class="lm-rule"></span>Seleção especial</span>
+    <span class="lbl">.lm-eyebrow · Jost 500 · tracking 0.22em</span>
+  </div>
+  <div class="blk">
+    <div class="price"><span class="now">R$ 189</span><span class="cur">,90</span><span class="was">R$ 279,90</span></div>
+    <span class="pix">R$ 171,00 no Pix</span>
+    <span class="lbl">Price lockup · tabular Jost</span>
+  </div>
+</body>
+</html>

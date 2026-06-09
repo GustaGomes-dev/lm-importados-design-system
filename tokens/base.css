@@ -1,0 +1,93 @@
+/* ===========================================================================
+   LM Importados — base reset & a few brand primitives / utilities
+   =========================================================================== */
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-weight: var(--fw-regular);
+  font-size: var(--t-body);
+  line-height: var(--lh-normal);
+  color: var(--text-2);
+  background: var(--surface-page);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-display);
+  color: var(--text-1);
+  margin: 0;
+}
+
+p { margin: 0; text-wrap: pretty; }
+
+a { color: inherit; text-decoration: none; }
+
+img { display: block; max-width: 100%; }
+
+::selection { background: var(--gold-400); color: var(--text-on-gold); }
+
+/* --- Eyebrow: the tracked uppercase gold label seen across the brand ---- */
+.lm-eyebrow {
+  font-family: var(--font-sans);
+  font-size: var(--t-eyebrow);
+  font-weight: var(--fw-medium);
+  letter-spacing: var(--ls-eyebrow);
+  text-transform: uppercase;
+  color: var(--text-gold);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+/* --- A thin gold rule used to flank eyebrows ---------------------------- */
+.lm-rule {
+  height: 1px;
+  width: 36px;
+  background: linear-gradient(90deg, var(--gold-500), transparent);
+  display: inline-block;
+}
+
+/* --- Page container ----------------------------------------------------- */
+.lm-container {
+  width: 100%;
+  max-width: var(--content-max);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+/* --- Gold gradient text (for the occasional luxe accent word) ----------- */
+.lm-gold-text {
+  background: linear-gradient(100deg, var(--gold-300), var(--gold-500) 55%, var(--gold-300));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* --- Subtle oud-smoke radial used behind heroes & feature bands --------- */
+.lm-aura {
+  position: relative;
+  isolation: isolate;
+}
+.lm-aura::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: radial-gradient(60% 80% at 70% 30%,
+              color-mix(in srgb, var(--gold-400) 14%, transparent), transparent 70%);
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; }
+}

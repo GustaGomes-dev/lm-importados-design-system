@@ -1,0 +1,60 @@
+/* ===========================================================================
+   LM Importados — Spacing, radius, shadow, layout & motion tokens
+   8px base rhythm. Soft luxe rounding. Warm shadows + gold glow.
+   =========================================================================== */
+
+:root {
+  /* --- Spacing scale (8px base) ----------------------------------------- */
+  --space-0:   0;
+  --space-1:   0.25rem;   /*  4 */
+  --space-2:   0.5rem;    /*  8 */
+  --space-3:   0.75rem;   /* 12 */
+  --space-4:   1rem;      /* 16 */
+  --space-5:   1.5rem;    /* 24 */
+  --space-6:   2rem;      /* 32 */
+  --space-7:   3rem;      /* 48 */
+  --space-8:   4rem;      /* 64 */
+  --space-9:   6rem;      /* 96 */
+  --space-10:  8rem;      /* 128 */
+
+  /* Section vertical rhythm (mobile-first → desktop) */
+  --section-y:   clamp(3.5rem, 8vw, 7rem);    /* @kind spacing */
+  --gutter:      clamp(1.25rem, 5vw, 5rem);   /* @kind spacing */
+  --content-max: 1240px;                       /* @kind spacing */
+
+  /* --- Radius — soft, premium ------------------------------------------- */
+  --radius-xs:   6px;
+  --radius-sm:   10px;
+  --radius-md:   16px;    /* default card                                  */
+  --radius-lg:   22px;    /* feature card / product tile                   */
+  --radius-xl:   30px;
+  --radius-pill: 999px;   /* buttons, chips, badges                        */
+
+  /* --- Borders ---------------------------------------------------------- */
+  --bw-hair: 1px;   /* @kind spacing */
+  --bw-med:  1.5px; /* @kind spacing */
+
+  /* --- Shadows — warm, soft, with the signature gold glow --------------- */
+  --shadow-xs: 0 1px 2px rgba(0,0,0,0.4);
+  --shadow-sm: 0 4px 14px rgba(0,0,0,0.45);
+  --shadow-md: 0 14px 36px rgba(0,0,0,0.5);
+  --shadow-lg: 0 28px 60px rgba(0,0,0,0.6);
+  --shadow-product: 0 30px 50px rgba(0,0,0,0.55);   /* bottle drop shadow  */
+  --shadow-gold: 0 14px 34px color-mix(in srgb, var(--gold-400) 24%, transparent);
+  --ring-gold: 0 0 0 1px color-mix(in srgb, var(--gold-400) 55%, transparent);
+
+  /* --- Motion ----------------------------------------------------------- */
+  --ease-out:   cubic-bezier(0.22, 1, 0.36, 1);   /* @kind other */
+  --ease-soft:  cubic-bezier(0.4, 0, 0.2, 1);     /* @kind other */
+  --dur-fast:   0.16s;  /* @kind other */
+  --dur-base:   0.25s;  /* @kind other */
+  --dur-slow:   0.45s;  /* @kind other */
+  --lift:       translateY(-4px);   /* @kind other */
+
+  /* --- Z-index ---------------------------------------------------------- */
+  --z-sticky:  100;  /* @kind other */
+  --z-header:  200;  /* @kind other */
+  --z-overlay: 900;  /* @kind other */
+  --z-modal:   1000; /* @kind other */
+  --z-toast:   1100; /* @kind other */
+}

@@ -1,0 +1,33 @@
+<!-- @dsCard group="Brand" viewport="700x250" name="Product aura & 100% Original selo" subtitle="Signature bottle presentation — gold halo panel + authenticity badge" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; padding: 24px; background: var(--surface-page); display:flex; gap: 24px; align-items: stretch; }
+  .panel { position: relative; flex: 0 0 200px; border-radius: var(--radius-lg); border: 1px solid var(--border-gold); background:
+      radial-gradient(70% 60% at 50% 38%, color-mix(in srgb, var(--gold-400) 22%, transparent), transparent 70%), var(--ink-850);
+      display:flex; align-items:center; justify-content:center; padding: 18px; }
+  .panel img { height: 180px; object-fit: contain; filter: drop-shadow(var(--shadow-product)); }
+  .selo { position:absolute; top: 12px; left: 12px; background: var(--gold-400); color: var(--text-on-gold); font-family: var(--font-sans); font-weight: 700; font-size: 11px; letter-spacing: .04em; padding: 7px 12px; border-radius: 999px; }
+  .notes { flex: 1; display:flex; flex-direction: column; justify-content: center; gap: 14px; }
+  .chips { display:flex; flex-wrap: wrap; gap: 8px; }
+  .chip { font-family: var(--font-sans); font-size: 12px; color: var(--gold-300); border: 1px solid var(--border-gold); background: var(--accent-soft); padding: 7px 13px; border-radius: 999px; white-space: nowrap; }
+  h3 { font-family: var(--font-display); color: var(--text-1); font-size: 30px; font-weight: 600; margin: 0; }
+  .b { font-family: var(--font-sans); font-size: 13px; color: var(--text-gold); letter-spacing:.04em; }
+  p { font-family: var(--font-sans); font-size: 13.5px; color: var(--text-2); line-height: 1.55; margin: 0; }
+</style>
+</head>
+<body>
+  <div class="panel">
+    <span class="selo">100% Original</span>
+    <img src="../assets/products/asad.jpg" alt="Asad Lattafa">
+  </div>
+  <div class="notes">
+    <div><div class="b">LATTAFA</div><h3>Asad</h3></div>
+    <div class="chips"><span class="chip">Fixação: Muito Alta</span><span class="chip">Projeção: Alta</span><span class="chip">Ocasião: Noite</span></div>
+    <p>Pimenta preta, tabaco, abacaxi, patchouli, café, baunilha e âmbar — uma assinatura intensa e marcante.</p>
+  </div>
+</body>
+</html>
